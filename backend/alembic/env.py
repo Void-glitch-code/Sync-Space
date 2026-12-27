@@ -9,6 +9,7 @@ from alembic import context
 
 from app.core.config import settings
 from app.database.base import Base
+from app.database import models # noqa: F401
 
 # Alembic configuration
 config = context.config

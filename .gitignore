@@ -12,5 +12,5 @@ __pycache__/
 node_modules/
 dist/
 
-# Environment variables
-.env
+
+infrastructure/.env
